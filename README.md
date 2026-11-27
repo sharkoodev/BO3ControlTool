@@ -1,4 +1,9 @@
 # BO3 Control Tool
+![.NET 8](https://img.shields.io/badge/.NET-8.0-512BD4)
+![C#](https://img.shields.io/badge/C%23-WPF-239120)
+![Platform](https://img.shields.io/badge/platform-Windows-blue)
+![License](https://img.shields.io/badge/license-MIT-green)
+![Status](https://img.shields.io/badge/status-Early%20Development-orange)
 
 A community-driven Windows application for managing and interacting with Call of Duty: Black Ops III on PlayStation 4.
 
