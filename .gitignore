@@ -36,3 +36,7 @@ Desktop.ini
 !.env.example
 secrets.json
 appsettings.Local.json
+
+# Temporary source backups
+*.backup
+*.pre-gsc

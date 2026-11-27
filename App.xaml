@@ -1,8 +1,8 @@
-﻿<Application x:Class="BO3ControlTool.App"
+<Application x:Class="BO3ControlTool.App"
              xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
              xmlns:local="clr-namespace:BO3ControlTool"
-             StartupUri="MainWindow.xaml">
+             StartupUri="src/BO3ControlTool/Views/MainWindow.xaml">
     <Application.Resources>
          
     </Application.Resources>
