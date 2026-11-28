@@ -2,6 +2,7 @@
 <p align="center">
   <img src="docs/assets/banner.png" width="100%" alt="BO3 Control Tool Banner">
 </p>
+
 ![.NET 8](https://img.shields.io/badge/.NET-8.0-512BD4)
 ![C#](https://img.shields.io/badge/C%23-WPF-239120)
 ![Platform](https://img.shields.io/badge/platform-Windows-blue)
